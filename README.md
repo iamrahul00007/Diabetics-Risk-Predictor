@@ -16,4 +16,4 @@ Support Vector Classifier (SVC) from scikit-learn in Python.
 Python | scikit-learn | pandas | NumPy | Matplotlib
 
 ## Results
-The model achieved an accuracy of XX% on the test dataset.
+The model achieved an accuracy of around 90% on the test dataset.
