@@ -1,8 +1,6 @@
 # Diabetics-Risk-Predictor
 A Diabetics risk predictor model which tells any person have diabetics issue or not.
 
-# Diabetes Classifier using SVC
-
 A machine learning project that predicts the likelihood of diabetes in patients 
 based on diagnostic health measurements. The classifier is built using a 
 Support Vector Classifier (SVC) from scikit-learn in Python.
